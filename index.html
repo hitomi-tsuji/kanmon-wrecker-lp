@@ -10,6 +10,23 @@
 
   gtag('config', 'AW-18311339142');
 </script>
+  <!-- Event snippet for LP電話ボタンクリック conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18311339142/hUl8CN-d598cEIa5w5tE',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>北九州市内レッカー搬送 一律33,000円｜関門モータース</title>
@@ -38,15 +55,15 @@ section{padding:84px 0}.title{text-align:center;margin-bottom:38px}.title span{c
 </head>
 <body id="top">
 <div class="top"><div class="wrap"><span>株式会社関門モータース｜北九州市門司区西新町2-1-14</span><span>レッカー受付 8:00〜22:00｜TEL 093-381-1000</span></div></div>
-<header class="hero"><div class="wrap hero-inner"><div class="badge">北九州市内のレッカー搬送なら</div><h1>車が動かない。<br>そんな時は<br>お電話ください。</h1><div class="price-box"><div class="price-label">搬送一律</div><div class="price">33,000<small>円</small></div><div class="price-note">事故・故障・車検切れ・走行不能などご相談ください</div></div><p class="lead">目的地への搬送から、整備・修理・車検のご相談まで。</p><p class="note">関門モータースは、レッカー対応後の整備・修理・車検まで相談できる地域密着の整備工場です。</p><div class="buttons"><a class="btn btn-red" href="tel:0933811000">今すぐ電話する</a><a class="btn btn-white" href="#cases">対応例を見る</a></div></div></header>
+<header class="hero"><div class="wrap hero-inner"><div class="badge">北九州市内のレッカー搬送なら</div><h1>車が動かない。<br>そんな時は<br>お電話ください。</h1><div class="price-box"><div class="price-label">搬送一律</div><div class="price">33,000<small>円</small></div><div class="price-note">事故・故障・車検切れ・走行不能などご相談ください</div></div><p class="lead">目的地への搬送から、整備・修理・車検のご相談まで。</p><p class="note">関門モータースは、レッカー対応後の整備・修理・車検まで相談できる地域密着の整備工場です。</p><div class="buttons"><a class="btn btn-red" onclick="returngtag_report_conversion(this.href);"href="tel:0933811000">今すぐ電話する</a><a class="btn btn-white" href="#cases">対応例を見る</a></div></div></header>
 <section class="worry"><div class="wrap"><div class="title"><span>FIRST CHECK</span><h2>不安なこと、先に解決します</h2></div><div class="worry-grid"><div class="worry-card">料金が不安…<br><b>北九州市内 搬送一律33,000円</b></div><div class="worry-card">今すぐ相談したい…<br><b>レッカー受付 8:00〜22:00</b></div><div class="worry-card">運んだ後が心配…<br><b>整備・修理・車検まで相談OK</b></div></div></div></section>
 <section><div class="wrap"><div class="title"><span>MAIN TROUBLE</span><h2>こんな時はお任せください</h2></div><div class="trouble-grid"><div class="trouble"><img class="icon-img" src="assets/icon-car.svg" alt=""><h3>事故</h3><p>事故後の車両搬送をご相談ください。</p></div><div class="trouble"><img class="icon-img" src="assets/icon-battery.svg" alt=""><h3>バッテリー上がり</h3><p>エンジンがかからない時もまずはお電話を。</p></div><div class="trouble"><img class="icon-img" src="assets/icon-gear.svg" alt=""><h3>エンジントラブル</h3><p>異音・警告灯・始動不能などのトラブルに。</p></div><div class="trouble"><img class="icon-img" src="assets/icon-tool.svg" alt=""><h3>走行不能・パンク</h3><p>自走できない、タイヤが不安な時も搬送します。</p></div></div></div></section>
 <section class="area-section"><div class="wrap area-card"><div><div class="title" style="text-align:left;margin-bottom:18px;"><span>AREA & PRICE</span><h2>対応エリア・料金</h2></div><p>北九州市内の搬送は、分かりやすい一律料金でご案内します。</p><div class="wards"><div>門司区</div><div>小倉北区</div><div>小倉南区</div><div>戸畑区</div><div>八幡東区</div><div>八幡西区</div><div>若松区</div><div>北九州市内</div></div></div><div class="area-big"><div class="mini">北九州市内 搬送一律</div><div class="big">33,000円</div><p>レッカー受付 8:00〜22:00</p></div></div></section>
 <section class="cases" id="cases"><div class="wrap"><div class="title"><span>REAL CASES</span><h2>こんな場合にも対応します</h2></div><div class="case-grid"><div class="case"><img src="assets/narrow.jpeg" alt="狭い道でのトラブル"><div class="case-body"><h3>脱輪・落輪</h3><p>狭い道や側溝付近で動けなくなった車両もご相談ください。</p></div></div><div class="case"><img src="assets/fall.jpeg" alt="転落した車両"><div class="case-body"><h3>走行不能・転落</h3><p>道路脇への転落や自走できない状態も、まずは状況をお電話でお伝えください。</p></div></div><div class="case"><img src="assets/night.jpeg" alt="夜間の車両トラブル"><div class="case-body"><h3>夜間のトラブル</h3><p>暗い場所での走行不能や事故後の搬送もご相談ください。</p></div></div><div class="case"><img src="assets/puncture.jpeg" alt="パンクした車両"><div class="case-body"><h3>パンク等</h3><p>パンクやタイヤまわりのトラブルで走行が不安な時も対応します。</p></div></div></div></div></section>
 <section class="reason"><div class="wrap reason-grid"><div class="reason-card"><div class="title" style="text-align:left;margin-bottom:18px;"><span>WHY KANMON MOTORS</span><h2>運んで終わり、ではありません。</h2></div><p>関門モータースは整備工場です。目的地への搬送はもちろん、故障や車検切れのお車は、そのまま<strong>整備・修理・車検の相談</strong>までできます。</p><p>「どこに頼めばいいか分からない」その時に、まず思い出してもらえる窓口を目指しています。</p></div><img src="assets/staff.jpeg" alt="関門モータースのスタッフ"></div></section>
 <section><div class="wrap"><div class="title"><span>FLOW</span><h2>お問い合わせから搬送まで</h2></div><div class="flow-grid"><div class="flow-card"><h3>まずは電話</h3><p>現在地、車種、車の状態をお聞かせください。</p></div><div class="flow-card"><h3>状況確認</h3><p>事故・故障・走行不能など内容を確認します。</p></div><div class="flow-card"><h3>搬送対応</h3><p>目的地、または関門モータースまで搬送します。</p></div><div class="flow-card"><h3>修理相談</h3><p>故障・車検切れの場合もそのまま相談できます。</p></div></div></div></section>
-<section><div class="wrap shop-grid"><div><div class="title" style="text-align:left;margin-bottom:22px;"><span>SHOP</span><h2>株式会社関門モータース</h2></div><ul class="info"><li><b>電話</b><a href="tel:0933811000">093-381-1000</a></li><li><b>住所</b>福岡県北九州市門司区西新町2-1-14</li><li><b>レッカー受付</b>8:00〜22:00</li><li><b>対応</b>レッカー・整備・修理・車検</li></ul></div><img src="assets/shop.jpeg" alt="関門モータース店舗外観"></div></section>
-<section class="final"><div class="wrap"><h2>北九州市内の搬送一律33,000円</h2><p>事故・故障・バッテリー上がり・エンジントラブル・走行不能など、まずはお電話ください。</p><div class="buttons" style="justify-content:center;"><a class="btn btn-white" href="tel:0933811000">093-381-1000へ電話する</a></div></div></section>
-<div class="fixed-call"><a class="tel" href="tel:0933811000">📞 今すぐ電話する</a><a class="price-mini" href="#top">北九州市内<br>搬送一律33,000円</a></div>
+<section><div class="wrap shop-grid"><div><div class="title" style="text-align:left;margin-bottom:22px;"><span>SHOP</span><h2>株式会社関門モータース</h2></div><ul class="info"><li><b>電話</b><a onclick="returngtag_report_conversion(this.href);"href="tel:0933811000">093-381-1000</a></li><li><b>住所</b>福岡県北九州市門司区西新町2-1-14</li><li><b>レッカー受付</b>8:00〜22:00</li><li><b>対応</b>レッカー・整備・修理・車検</li></ul></div><img src="assets/shop.jpeg" alt="関門モータース店舗外観"></div></section>
+<section class="final"><div class="wrap"><h2>北九州市内の搬送一律33,000円</h2><p>事故・故障・バッテリー上がり・エンジントラブル・走行不能など、まずはお電話ください。</p><div class="buttons" style="justify-content:center;"><a class="btn btn-white" onclick="returngtag_report_conversion(this.href);"href="tel:0933811000">093-381-1000へ電話する</a></div></div></section>
+<div class="fixed-call"><a class="tel" onclick="returngtag_report_conversion(this.href);"href="tel:0933811000">📞 今すぐ電話する</a><a class="price-mini" href="#top">北九州市内<br>搬送一律33,000円</a></div>
 <footer>© 株式会社関門モータース</footer>
 </body></html>
